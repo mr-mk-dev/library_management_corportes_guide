@@ -109,3 +109,4 @@ Library/
 - Borrow period: **14 days**
 - Fine rate: **$2.00 per day** overdue
 - Fine is calculated automatically on return
+# library_management_corportes_guide
